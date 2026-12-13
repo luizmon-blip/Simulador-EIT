@@ -10,6 +10,7 @@ Original file is located at
 import matplotlib.pyplot as plt
 import numpy as np
 import streamlit as st
+import math
 
 # Configuração da página
 st.set_page_config(page_title="Simulador EIT", layout="centered")
