@@ -105,7 +105,7 @@ X_1 = omega * L - (1 / (omega * C_1))
 X_2 = omega * L - (1 / (omega * C_2))
 X_C = 1 / (omega * C_acop_F)
 
-X_eq1 = R_2 + (R_1 * X_C**2/(R_1**2 + (X_1 - X_C)**2)
+X_eq1 = R_2 + (R_1 * X_C**2)/(R_1**2 + (X_1 - X_C)**2)
 X_eq2 = (X_C*(X_1*X_C - R_1**2 - X_1**2))/(R_1**2 + (X_1 - X_C)**2) + X_2
 Z_eq = np.sqrt(X_eq1**2 + X_eq2**2)
 V_p1 = 2 * (R_2 * V_M) / Z_eq
