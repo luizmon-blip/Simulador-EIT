@@ -24,9 +24,9 @@ st.sidebar.header("Parâmetros de Controle")
 
 capacitor_de_acoplamento = st.sidebar.slider(
     label="Capacitor de acoplamento C (nF)",
-    min_value=37.0,
-    max_value=337.0,
-    value=37.0,
+    min_value=17.0,
+    max_value=207.0,
+    value=47.0,
     step=10.0,
 )
 
@@ -35,23 +35,23 @@ st.sidebar.subheader("Componentes do Circuito")
 R_1 = st.sidebar.number_input(
     label="Resistor 1 - R₁ (Ω)",
     min_value=0.0,
-    max_value=1000.0,
+    max_value=200.0,
     value=0.0,
-    step=1.0,
+    step=10.0,
 )
 
 R_2 = st.sidebar.number_input(
     label="Resistor 2 - R₂ (Ω)",
     min_value=0.0,
-    max_value=1000.0,
+    max_value=200.0,
     value=96.0,
-    step=1.0,
+    step=10.0,
 )
 
 L_mH = st.sidebar.slider(
     label="Indutância - L (mH)",
     min_value=0.01,
-    max_value=1.0,
+    max_value=1.1,
     value=1.0,
     step=0.1,
 )
