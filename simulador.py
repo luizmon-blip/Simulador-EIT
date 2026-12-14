@@ -31,9 +31,8 @@ capacitor_de_acoplamento = st.sidebar.slider(
     step=10.0,
 )
 
-st.sidebar.subheader("Componentes do Circuito")
 
-R_1 = st.sidebar.number_input(
+R_1 = st.sidebar.slider(
     label="Resistor 1 - R₁ (Ω)",
     min_value=0.0,
     max_value=1000.0,
@@ -41,7 +40,7 @@ R_1 = st.sidebar.number_input(
     step=10.0,
 )
 
-R_2 = st.sidebar.number_input(
+R_2 = st.sidebar.slider(
     label="Resistor 2 - R₂ (Ω)",
     min_value=0.0,
     max_value=1000.0,
