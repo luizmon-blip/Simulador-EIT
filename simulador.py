@@ -127,7 +127,7 @@ ax.tick_params(axis="both", labelsize=10)
 y_max = max(2.2, float(np.max(V_pp)) * 1.15, float(np.max(V_p1)) * 1.15)
 ax.set_ylim(bottom=0, top=y_max)
 ax.grid(True, linestyle="--", alpha=0.7)
-ax.legend(["Aproximação", "Sem aproximação"], fontsize=10)
+ax.legend(["Solução Aproximada", "Solução Completa"], fontsize=10)
 fig.tight_layout()
 
 st.pyplot(fig, bbox_inches="tight")
