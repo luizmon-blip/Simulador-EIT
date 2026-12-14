@@ -28,7 +28,7 @@ capacitor_de_acoplamento = st.sidebar.slider(
     min_value=17.0,
     max_value=207.0,
     value=47.0,
-    step=10.0,
+    step=1.0,
 )
 
 
@@ -37,7 +37,7 @@ R_1 = st.sidebar.slider(
     min_value=0.0,
     max_value=1000.0,
     value=0.0,
-    step=10.0,
+    step=1.0,
 )
 
 R_2 = st.sidebar.slider(
@@ -45,12 +45,12 @@ R_2 = st.sidebar.slider(
     min_value=0.0,
     max_value=1000.0,
     value=96.0,
-    step=10.0,
+    step=1.0,
 )
 
 L_mH = st.sidebar.slider(
     label="Indutância - L (mH)",
-    min_value=0.01,
+    min_value=0.0,
     max_value=1.1,
     value=1.0,
     step=0.1,
