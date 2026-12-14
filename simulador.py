@@ -36,7 +36,7 @@ st.sidebar.subheader("Componentes do Circuito")
 R_1 = st.sidebar.number_input(
     label="Resistor 1 - R₁ (Ω)",
     min_value=0.0,
-    max_value=200.0,
+    max_value=1000.0,
     value=0.0,
     step=10.0,
 )
@@ -44,7 +44,7 @@ R_1 = st.sidebar.number_input(
 R_2 = st.sidebar.number_input(
     label="Resistor 2 - R₂ (Ω)",
     min_value=0.0,
-    max_value=200.0,
+    max_value=1000.0,
     value=96.0,
     step=10.0,
 )
